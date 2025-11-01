@@ -1,4 +1,4 @@
-{% set version = "0.2.11" %}
+{% set version = "0.3.0" %}
 
 package:
   name: product-key-memory
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/lucidrains/product-key-memory/archive/{{ version }}.tar.gz
-  sha256: b1f90ae55510a7059fc596458d7c00baad73b9289473ba5f1f95dbea7dcef4aa
+  sha256: 0487aace705b46cda502189a67b5e6d81db4843a7b9ae626b92715e7ea5f7d91
 
 build:
   number: 0
